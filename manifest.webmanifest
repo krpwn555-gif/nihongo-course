@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "日本語コース · Japanese Course",
+  "short_name": "日本語コース",
+  "description": "Learn Japanese with lessons, quizzes and speaking practice.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ECEFEA",
+  "theme_color": "#1D252C",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
